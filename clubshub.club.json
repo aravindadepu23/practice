@@ -1,0 +1,40 @@
+[{
+  "_id": {
+    "$oid": "68a6e52707dfd7d6533e0188"
+  },
+  "name": "AAkarshan",
+  "desc": "A club for Art enthusiasts.",
+  "category": "Cultural",
+  "img": "https://imgs.search.brave.com/jtNV4bgLpWa0CqpEggP-lSOPsKseQKGOxxaNZyMEro8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9rZXNo/YXYuY29kZXMvc3Rh/dGljLzVhZmFiYjg5/MDY0ZjcyNjY4ZmQ2/Y2U5YTI1NTBhNTg0/LzM2ZGQ0L2ZlYXR1/cmUuanBn",
+  "details": "The Art Club is a vibrant community for students passionate about creativity and self-expression. We explore painting, sketching, sculpture, and digital art through hands-on workshops. Open to all skill levels, we foster a supportive environment for beginners and experienced artists alike. Our weekly meetings include live demonstrations, critique sessions, and collaborative projects. Members can showcase their work at our annual campus art exhibition. We also host guest lectures from local artists and organize gallery visits. The club encourages experimentation with new mediums like watercolor, acrylics, and mixed media. Join us to connect with fellow creatives and unleash your artistic potential. No prior experience is required—just bring your imagination! Contact us at artclub@university.edu for more details."
+},
+{
+  "_id": {
+    "$oid": "68a75fa107dfd7d6533e0193"
+  },
+  "name": "Abhinaya",
+  "desc": "A club for theater enthusiasts to perform, act, and explore stagecraft.",
+  "category": "Cultural",
+  "img": "https://www.kmit.in/intiatives/LOGOs/AbhinayaLogo.jpg",
+  "details": "drama club"
+},
+{
+  "_id": {
+    "$oid": "68a7616407dfd7d6533e0195"
+  },
+  "name": "Recurse",
+  "desc": "A hub for coding enthusiasts, innovators, and technology lovers.",
+  "category": "Technical",
+  "img": "\nhttps://www.kmit.in/intiatives/LOGOs/Recurse-Logo.jpg",
+  "details": "coding club"
+},
+{
+  "_id": {
+    "$oid": "68a761b607dfd7d6533e0197"
+  },
+  "name": "Vachan",
+  "desc": "A club dedicated to improving public speaking, debating, and communication skills.",
+  "category": "Literary",
+  "img": "https://www.kmit.in/intiatives/LOGOs/Vachan-Logo.jpg",
+  "deatails": "speakers club"
+}]
